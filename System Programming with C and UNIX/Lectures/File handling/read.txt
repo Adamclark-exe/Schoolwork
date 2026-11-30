@@ -1,0 +1,4 @@
+$Hello Class
+Lets learn about file handling
+42 Why?
+120 When? 49

@@ -1,0 +1,98 @@
+#wsl Zone ids
+*:Zone.Identifier
+
+# Operating System Files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+Desktop.ini
+
+# Editor and IDE Files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.project
+.classpath
+.settings/
+*.sublime-project
+*.sublime-workspace
+.vs/
+
+# Compiled Files
+*.o
+*.obj
+*.exe
+*.out
+*.app
+*.dll
+*.so
+*.dylib
+*.a
+*.lib
+*.class
+*.pyc
+*.pyo
+__pycache__/
+
+# Build Directories
+build/
+dist/
+target/
+out/
+bin/
+obj/
+
+# Package Manager Directories
+node_modules/
+bower_components/
+vendor/
+packages/
+
+# Log Files
+*.log
+logs/
+*.tmp
+
+# Environment and Configuration
+.env
+.env.local
+.env.*.local
+*.key
+*.pem
+config.local.*
+
+# Archives
+*.zip
+*.tar
+*.tar.gz
+*.rar
+*.7z
+
+# Backup Files
+*.bak
+*.backup
+*.old
+
+# Test Coverage
+coverage/
+*.cover
+.coverage
+htmlcov/
+
+# Miscellaneous
+*.cache
+.temp/
+temp/
+tmp/
+
+#data
+.csv
+.xlsx
+.xlsm
+.xlsb
